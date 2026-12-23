@@ -1,0 +1,2 @@
+# Optional. The CSV/JSON model has no third-party dependencies.
+XlsxWriter>=3.1,<4

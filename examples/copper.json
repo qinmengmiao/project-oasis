@@ -1,0 +1,36 @@
+{
+  "sector": "mining",
+  "asset": {
+    "ore_tonnes": 2000000,
+    "grade": 0.008,
+    "recovery": 0.9,
+    "payability": 0.96,
+    "reserve_tonnes": 27000000
+  },
+  "finance": {
+    "years": 12,
+    "capex": 220000000,
+    "unit_price": 8000,
+    "fixed_opex": 51000000,
+    "variable_cost": 450,
+    "opex_growth": 0.015,
+    "collection_days": 45,
+    "debt_share": 0.55,
+    "rate": 0.06,
+    "tenor": 8,
+    "tax_rate": 0.25,
+    "depreciation_years": 12
+  },
+  "scenarios": {
+    "lower_grade": {
+      "asset": {
+        "grade": 0.0068
+      }
+    },
+    "price_down": {
+      "finance": {
+        "unit_price": 6800
+      }
+    }
+  }
+}

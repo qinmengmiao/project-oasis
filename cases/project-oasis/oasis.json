@@ -1,0 +1,36 @@
+{
+  "sector": "hydrogen",
+  "asset": {
+    "solar_mw": 100,
+    "solar_cf": 0.4,
+    "electrolyzer_mw": 50,
+    "hours_per_day": 24,
+    "kwh_per_kg": 55
+  },
+  "finance": {
+    "years": 20,
+    "capex": 90000000,
+    "unit_price": 4.5,
+    "fixed_opex": 2700000,
+    "variable_cost": 0,
+    "opex_growth": 0.02,
+    "collection_days": 90,
+    "debt_share": 0.7,
+    "rate": 0.065,
+    "tenor": 15,
+    "tax_rate": 0.1,
+    "depreciation_years": 20
+  },
+  "scenarios": {
+    "daylight": {
+      "asset": {
+        "hours_per_day": 12
+      }
+    },
+    "peak": {
+      "asset": {
+        "hours_per_day": 9.6
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Finance Case"
+  short_description: "Build and test project cash flows, debt and returns"
+  default_prompt: "Use $project-finance-case to turn my investment brief into a checked cash flow model and explain its main risks."

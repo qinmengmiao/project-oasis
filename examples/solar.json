@@ -1,0 +1,34 @@
+{
+  "sector": "power",
+  "asset": {
+    "capacity_mw": 80,
+    "net_capacity_factor": 0.22,
+    "curtailment": 0.03
+  },
+  "finance": {
+    "years": 20,
+    "capex": 56000000,
+    "unit_price": 62,
+    "fixed_opex": 1400000,
+    "variable_cost": 2,
+    "opex_growth": 0.02,
+    "collection_days": 60,
+    "debt_share": 0.65,
+    "rate": 0.055,
+    "tenor": 12,
+    "tax_rate": 0.2,
+    "depreciation_years": 20
+  },
+  "scenarios": {
+    "grid_limit": {
+      "asset": {
+        "curtailment": 0.18
+      }
+    },
+    "late_payment": {
+      "finance": {
+        "collection_days": 140
+      }
+    }
+  }
+}
