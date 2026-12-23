@@ -2,7 +2,7 @@
 
 一套从实物产量推到股东现金流的中文建模工具。用铜矿、光伏和绿氢三个案例，练习把工程条件、商业合同和贷款条款放在同一张时间轴上，判断项目在什么条件下值得投资。
 
-**[下载完整项目 ZIP](https://github.com/qinmengmiao/project-oasis/archive/refs/heads/main.zip)**　·　[原题与视频教程](cases/project-oasis/README.md)　·　[建模 Skill](skills/project-finance-case/SKILL.md)　·　[项目看板](https://github.com/users/qinmengmiao/projects/2)
+**[下载完整项目 ZIP](https://github.com/qinmengmiao/project-oasis/archive/refs/heads/main.zip)**　·　[原题与视频教程](cases/project-oasis/README.md)　·　[绿氢项目提交格式参考版](cases/project-oasis/submission/README.md)　·　[建模 Skill](skills/project-finance-case/SKILL.md)　·　[项目看板](https://github.com/users/qinmengmiao/projects/2)
 
 下载并解压后，用浏览器打开根目录的 [index.html](index.html)，切换三个行业的九种情景。可直接阅读和播放，无需安装 Python。GitHub 文件预览会显示 HTML 源码，互动功能请在解压后的网页中使用。
 
